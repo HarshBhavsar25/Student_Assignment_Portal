@@ -1,0 +1,12 @@
+/* assets/css/style.css */
+/* Tailwind handles most styling, but we can put custom overrides here */
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.truncate {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
